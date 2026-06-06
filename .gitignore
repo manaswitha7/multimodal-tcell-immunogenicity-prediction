@@ -11,6 +11,7 @@ log Report.docx
 
 # Generated data
 *.csv
+!final_dataset_with_population.csv
 *.xlsx
 
 # Python cache
